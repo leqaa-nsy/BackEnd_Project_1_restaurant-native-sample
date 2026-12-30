@@ -3,7 +3,7 @@
 مشروع Backend مبني بـ **Native PHP 8+** و**MySQL (PDO)** لإدارة طلبات المطعم (`index.php`, `create.php`, `edit.php`, `delete.php`) مع نظام تسجيل دخول وجلسات (`login.php`, `logout.php`).
 
 ## عرض عملي (Demo Video)
-> أضف هنا رابط الفيديو (مثلاً على YouTube أو Google Drive أو LinkedIn) أو ارفعه كـ Release/Issue واسحب رابطه هنا:
+https://drive.google.com/file/d/1GNt_3K5WFKnDFlclrDezHeYsoeBa4yQ1/view?usp=drive_link
 > - [مشاهدة فيديو التشغيل والتجربة](#)
 
 ## المتطلبات
